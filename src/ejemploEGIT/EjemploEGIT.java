@@ -7,7 +7,8 @@ public class EjemploEGIT {
 		System.out.println("Segundo cambio desde master");
 		System.out.println("Primer commit de Rama 1");
 		System.out.println("Tercer commit desde master");
-		
+		System.out.println("Segundo Cambio Rama 1");
+
 	}
 
 }
